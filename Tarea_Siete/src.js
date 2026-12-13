@@ -1,5 +1,33 @@
-
 import './src.css';
+
+// Seleccionar el documento
+const html = document.documentElement;
+
+// Seleccionar el botón de cambio de tema
+const btnTema = document.querySelector('#btn-tema');
+
+// Recuperar el tema guardado
+const temaGuardado = localStorage.getItem('tema');
+
+// Aplicar el tema inicial
+if (temaGuardado === 'dark') {
+    html.classList.add('dark');
+}
+
+// Cambiar el tema al presionar el botón
+if (btnTema) {
+    btnTema.addEventListener('click', () => {
+
+        html.classList.toggle('dark');
+
+        const temaActual = html.classList.contains('dark')
+            ? 'dark'
+            : 'light';
+
+        localStorage.setItem('tema', temaActual);
+
+    });
+}
 
 // Seleccionar todos los productos
 const productos = document.querySelectorAll('article');

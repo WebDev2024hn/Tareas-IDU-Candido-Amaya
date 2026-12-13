@@ -8,16 +8,24 @@
     <script type="module" src="/src.js"></script>
 </head>
 
-<body class="bg-gray-100 text-gray-800">
+<body class="bg-gray-100 dark:bg-gray-950 text-gray-800 dark:text-gray-100">
 
     <!-- Encabezado -->
-    <header class="bg-white shadow-md">
-        <div class="max-w-7xl mx-auto px-6 py-5">
-            <h1 class="text-2xl font-bold text-blue-700">
+    <header class="bg-white dark:bg-gray-900 shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold text-blue-700 dark:text-blue-400">
                 TechStore
             </h1>
+
+            <button id="btn-tema" type="button"
+                class="px-4 py-2 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                ☾ Cambiar tema
+            </button>
+
         </div>
     </header>
+
 
     <!-- Contenido principal -->
     <main class="max-w-7xl mx-auto px-6 py-8">
@@ -28,7 +36,7 @@
                 Nuestros productos
             </h2>
 
-            <p class="text-gray-500">
+            <p class="text-gray-500 dark:text-gray-400">
                 Encuentra los mejores productos tecnológicos.
             </p>
         </section>
@@ -36,275 +44,265 @@
         <!-- Listado de productos -->
         <section class="grid grid-cols-1 min-[480px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
 
+
             <!-- Producto 1 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Laptop"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Laptop Lenovo
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Laptop ideal para trabajo y estudio.
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $650.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
 
             <!-- Producto 2 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Smartphone"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Smartphone Samsung
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Smartphone con excelente rendimiento.
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $350.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
 
             <!-- Producto 3 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Audífonos"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Audífonos Bluetooth
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Sonido de alta calidad y conexión inalámbrica.
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $75.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
 
             <!-- Producto 4 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400" alt="Teclado"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Teclado Mecánico
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Teclado mecánico ideal para gaming y productividad.
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $90.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
 
             <!-- Producto 5 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1771521971801-b24e291166d1" alt="Teclado RGB"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Teclado Mecánico RGB
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Teclado mecánico ideal para gaming y productividad con iluminacion RGB.
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $105.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
 
             <!-- Producto 6 -->
-            <article class="bg-white rounded-lg shadow-md p-5">
+            <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-5">
                 <img src="https://images.unsplash.com/photo-1590602846989-e99596d2a6ee" alt="Microfono"
                     class="w-full h-48 object-cover rounded-md mb-4">
 
-                <h3 class="text-xl font-bold mb-2">
+                <h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">
                     Microfono
                 </h3>
 
-                <p class="text-gray-500 mb-4">
+                <p class="text-gray-500 dark:text-gray-300 mb-4">
                     Microfono con cancelacion de ruido
                 </p>
 
                 <div class="flex flex-col gap-3">
-                
-                    <span class="text-blue-700 font-bold text-lg">
+                    <span class="text-blue-700 dark:text-blue-400 font-bold text-lg">
                         $30.00
                     </span>
-                
-                     <div class="flex flex-wrap justify-between items-center gap-3">
-                
+
+                    <div class="flex flex-wrap justify-between items-center gap-3">
                         <div class="flex items-center gap-2">
-                
                             <span class="text-sm font-semibold">Cantidad:</span>
-                
-                            <button type="button" data-decrease class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-decrease
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 −
                             </button>
-                
+
                             <span data-quantity class="font-bold">1</span>
-                
-                            <button type="button" data-increase class="bg-gray-200 px-2 py-1 rounded hover:bg-gray-300">
+
+                            <button type="button" data-increase
+                                class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white px-2 py-1 rounded hover:bg-gray-300 dark:hover:bg-gray-600">
                                 +
                             </button>
-                
                         </div>
-                
-                        <button class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 whitespace-nowrap text-sm">
+
+                        <button
+                            class="bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 dark:hover:bg-blue-500 whitespace-nowrap text-sm">
                             Comprar
                         </button>
-                
                     </div>
                 </div>
             </article>
+
 
         </section>
 
