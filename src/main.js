@@ -8,7 +8,7 @@ document.querySelector('#app').innerHTML = `
         Candido Amaya
       </a>
 
-      <div role="navigation" aria-label="Navegación principal" class="flex flex-wrap justify-center gap-5 text-sm text-slate-300">
+      <div class="flex flex-wrap justify-center gap-5 text-sm text-slate-300">
         <a href="#biografia" class="hover:text-cyan-400">Biografía</a>
         <a href="#experiencia" class="hover:text-cyan-400">Experiencia</a>
         <a href="#habilidades" class="hover:text-cyan-400">Habilidades</a>

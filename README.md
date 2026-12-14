@@ -1,16 +1,81 @@
-# React + Vite
+# Portafolio Profesional – Candido Amaya
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio personal desarrollado como proyecto académico para la clase de Interfaz de Usuario en CEUTEC.
 
-Currently, two official plugins are available:
+## Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visitar portafolio](https://portafolio-candido-amaya.web.app)
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HTML5
+- JavaScript
+- Tailwind CSS 4
+- Vite
+- Firebase Hosting
 
-## Expanding the ESLint configuration
+## Características
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Diseño responsive y adaptable a dispositivos móviles.
+- Secciones de biografía, experiencia profesional y habilidades técnicas.
+- Navegación interna entre secciones.
+- Enlaces a perfiles profesionales.
+- Estilos visuales con Tailwind CSS.
+
+## Accesibilidad
+
+Se realizaron evaluaciones utilizando Lighthouse y WAVE.
+
+- Lighthouse: 95/100 en accesibilidad.
+- WAVE: 0 errores y 0 errores de contraste.
+- Se identificaron y documentaron 3 alertas de evaluación automática.
+
+El detalle de los resultados se encuentra en `REPORTE-ACCESIBILIDAD.md`.
+
+## Instalación y ejecución local
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/WebDev2024hn/Tareas-IDU-Candido-Amaya.git
+```
+
+Entrar a la carpeta:
+
+```bash
+cd Tareas-IDU-Candido-Amaya
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Iniciar el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+Generar la versión de producción:
+
+```bash
+npm run build
+```
+
+## Despliegue
+
+El proyecto utiliza Firebase Hosting.
+
+Para publicar una nueva versión:
+
+```bash
+firebase deploy --only hosting
+```
+
+## Autor
+
+Candido Amaya
+
+GitHub: [@WebDev2024hn](https://github.com/WebDev2024hn)
